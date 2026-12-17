@@ -1,0 +1,15 @@
+#!/bin/sh
+# Refuse any commit that stages a path under items/heldout/.
+# Case-insensitive because macOS file names ignore case.
+# Activate in a fresh clone with: git config core.hooksPath .githooks
+
+staged=$(git diff --cached --name-only --no-renames | grep -i '^items/heldout/')
+
+if [ -n "$staged" ]; then
+  echo "pre-commit: refusing to commit held-out items. Staged paths:" >&2
+  printf '%s\n' "$staged" | sed 's/^/  /' >&2
+  echo "Unstage them with: git rm --cached -r -- <path>" >&2
+  exit 1
+fi
+
+exit 0

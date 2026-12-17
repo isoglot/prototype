@@ -1,0 +1,23 @@
+# Held-out items never enter git. Also blocked by .githooks/pre-commit.
+items/heldout/
+
+# Raw model outputs: local only, append-only.
+runs/
+
+# Downloaded third-party datasets. Sources and licenses are in data/README.md.
+data/external/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

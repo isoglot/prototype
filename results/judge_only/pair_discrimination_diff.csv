@@ -1,0 +1,7 @@
+model_key,delta_pair_discrimination,delta_pair_discrimination_lo,delta_pair_discrimination_hi
+claude-opus-5.5,0.0,0.0,0.0
+claude-sonnet-5.5,0.0,0.0,0.0
+gemini-3.5-flash-lite,0.0,0.0,0.0
+gpt-5.6-luna,0.08333333333333326,0.0,0.22916666666666663
+gpt-6.1-sol,0.0625,0.0,0.16666666666666674
+mean_over_models,0.029166666666666653,0.0,0.07093749999999945

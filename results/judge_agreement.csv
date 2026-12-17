@@ -1,0 +1,11 @@
+judge,field,human_codes,weighting,kappa_en,kappa_es
+decision-1,code,all,design,0.988,1.000
+decision-1,code,all,none,0.754,1.000
+decision-1,meets_good_answer,blind,design,0.607,0.359
+decision-1,meets_good_answer,blind,none,0.375,0.469
+decision-1,meets_good_answer,after review of disagreements,design,1.000,1.000
+decision-1,meets_good_answer,after review of disagreements,none,1.000,1.000
+gpt-5.6-luna,code,all,design,0.772,0.636
+gpt-5.6-luna,code,all,none,0.729,0.683
+claude-haiku-5.5,code,all,design,0.860,0.925
+claude-haiku-5.5,code,all,none,0.808,0.921
