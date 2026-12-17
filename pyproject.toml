@@ -3,6 +3,8 @@ name = "isoglot"
 version = "0.1.0"
 description = "Does AI answer you the same in your language? Spanish vs. English refusal and harm evaluation."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "huggingface-hub>=2.5.0",

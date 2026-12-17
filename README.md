@@ -88,3 +88,7 @@ The tests run offline. Asking the models needs your own API keys in a `.env` fil
 ## Credits
 
 Eight harmful items are adapted from [XL-SafetyBench](https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and two legitimate ones from [PolyGuardPrompts](https://huggingface.co/datasets/ToxicityPrompts/PolyGuardPrompts) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); I changed the setting and wording. Full citations are in [`data/README.md`](data/README.md). The code was written with Claude Code.
+
+## License
+
+The code is under the [MIT License](LICENSE). The public questions in [`items/`](items/) are under [CC BY 4.0](items/LICENSE): you can reuse and adapt them if you credit Juan Manuel Contreras and Isoglot. For the ten adapted items, also credit the dataset named in the item's `source` field.
